@@ -11,7 +11,7 @@ A first-principles masterclass for a technology founder
 
 VISHAL INFRASYS  |  Integrity · Intelligence · Infrastructure
 
-Version 1.0  •  5 December 2026  •  Reference ID: VI-TM-MR-001
+Version 1.1  •  5 December 2026  •  Reference ID: VI-TM-MR-001
 
 ### Purpose and scope
 
@@ -47,7 +47,7 @@ Foundation F01–F12 comes first. Executive E01–E24 follows, reusing earlier m
 | VI-TM-V01 | Technology_Masterclass_Volume_01 (15 pages); language primer and lessons 1–8 | Retained; reference |
 | VI-TM-V02 | Technology_Masterclass_Volume_02 (7 pages); networks, APIs, IoT, identity and trust | Retained; reference |
 | VI-TM-F01 | Conversation foundation lesson; reconstructed on register p. 6 | Introduced |
-| VI-TM-F02 | New mathematics lesson; register pp. 7–9 | Introduced; practice pending |
+| VI-TM-F02 | [Expanded mathematics lesson v1.1](foundations/F02-fundamental-mathematics.md); original notes retained below | Taught; practice and mastery assessment pending |
 
 ### Method and progression
 
@@ -68,7 +68,7 @@ Twelve modules build the prerequisite scientific and computational vocabulary. I
 | ID / topic | Core content and outcome | Current state |
 | --- | --- | --- |
 | F01 Science and systems | Scientific method, matter, energy, information, computation, control; identify system components and feedback. | Introduced; assessment open |
-| F02 Mathematics | Numbers, units, ratios, algebra, functions, logic; compute and check a result. | Introduced here; practice open |
+| F02 Mathematics | Numbers, units, ratios, algebra, functions, logic, statistics and probability; compute and check a result. | Taught; assessment open |
 | F03 Matter and materials | Atoms, elements, bonding, conductors, insulators, material properties. | Next after F02 |
 | F04 Energy and electricity | Energy, power, voltage, current, resistance, safe low-voltage concepts. | Planned |
 | F05 Electronics | Circuits, diodes, transistors, semiconductors, sensors, microcontrollers. | Planned |
@@ -308,9 +308,9 @@ REGISTER  /  02
 
 Register new learning under a stable F, E or A ID. For each module record date, version, learning objectives, references, notes, exercises, answers, observed results, misconceptions, status and next action. Revise the master register; keep source editions as read-only historical references. Use actual exercise outcomes, not assumed completion.
 
-Module ID: F02 | Version: 1.0
-State: introduced; mastery unassessed
-Evidence: worked examples + 10 practice questions
+Module ID: F02 | Version: 1.1
+State: taught; mastery unassessed
+Evidence: [expanded lesson](foundations/F02-fundamental-mathematics.md), worked examples, 10 core practice questions and extension exercises
 Next: assess F02; then F03 matter and materials
 
 ### Resume instruction
