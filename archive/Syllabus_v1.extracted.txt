@@ -1,0 +1,282 @@
+---
+Page 1 of 6
+
+
+TECHNOLOGY MASTERCLASS / EXECUTIVE CURRICULUM
+
+
+
+
+Technology Masterclass
+Executive programme in technology, AI and systems engineering
+CURRICULUM / VERSION 1.0 / 05 DECEMBER 2026
+A self-paced, founder-oriented curriculum for developing independent technological judgment, from
+computing fundamentals through enterprise-scale systems integration.
+
+Programme specification
+    Format                    Proposed structure
+
+    Duration                  24 weeks • 6 hours/week • 144 total hours
+
+    Entry requirement         No prior coding experience; basic smartphone/computer literacy
+
+                              Chat-based lessons, handbook chapters, demonstrations, sandbox labs and
+    Delivery
+                              reviews
+
+    Learning tools            Android-friendly exercises; optional low-resource PC labs; open-source first
+
+    Case studies              RupayKg, ARANYA, AVEP, NexusTalent, SHAKTI and TradeWinds
+
+
+Learning outcomes
+     Explain the hardware, software, data and AI stack and how its layers communicate.
+     Read and challenge requirements, code, API contracts, architecture diagrams and test evidence.
+     Design secure, interoperable, low-cost systems and evaluate technical and commercial feasibility.
+     Supervise engineers and AI agents using evidence, clearly bounded authority and release gates.
+
+Curriculum map
+Phase 1: Foundations and infrastructure (weeks 1–6)
+Phase 2: Software and data engineering (weeks 7–12)
+Phase 3: Hardware integration and AI (weeks 13–18)
+Phase 4: Governance, architecture and commercialisation (weeks 19–24)
+This is a proposed internal learning programme, not an accredited qualification. All practice uses illustrative
+or authorized data. Platform case studies do not imply implemented functionality or regulatory approval.
+
+
+
+
+                                                                                  SYLLABUS v1.0 • 05 DEC 2026 | 1
+
+---
+Page 2 of 6
+
+
+TECHNOLOGY MASTERCLASS / EXECUTIVE CURRICULUM
+PHASE 01 / SIX WEEKS / 36 HOURS
+
+
+Foundations and infrastructure
+Explain how a computer executes instructions, navigate project files and interpret a controlled software
+release.
+
+Week 01 | Digital literacy and computational thinking
+Markdown, JSON, YAML, XML, algorithms, Boolean logic, binary and abstraction.
+Practical: Write a structured SHAKTI instruction and translate it into JSON and YAML.
+
+Week 02 | Hardware and operating systems
+CPU, GPU, memory, storage, semiconductors, firmware, kernel, processes and file systems.
+Practical: Draw the computer stack; estimate memory needs on an 8 GB PC.
+
+Week 03 | Terminal, Git and GitHub
+CLI, paths, commits, branches, PRs, merge conflicts, version history and provenance.
+Practical: Use a disposable Git repository and review a sample PR without merging.
+
+Week 04 | Runtime, containers and cloud
+Dependencies, Node.js, Python, Docker, virtual machines, cloud models, environments, CI/CD.
+Practical: Map a container deployment and identify persistent data and rollback needs.
+
+Week 05 | Networking and the internet
+IP, MAC, DNS, TCP/UDP, ports, routers, firewalls, TLS, HTTP and latency.
+Practical: Trace a browser-to-server request and diagnose an illustrative connection failure.
+
+Week 06 | APIs and communication protocols
+REST, methods/status codes, JSON Schema, OpenAPI, webhooks, MQTT, WebSockets, gRPC basics.
+Practical: Design a sensor-reading API contract and inspect sample HTTP requests.
+
+Progression checkpoint
+Volume 01 covers substantial parts of weeks 1–4; week 5 has begun. Coverage is not mastery. Review
+through short diagnostic exercises before moving on.
+
+
+
+
+                                                                                SYLLABUS v1.0 • 05 DEC 2026 | 2
+
+---
+Page 3 of 6
+
+
+TECHNOLOGY MASTERCLASS / EXECUTIVE CURRICULUM
+PHASE 02 / SIX WEEKS / 36 HOURS
+
+
+Software and data engineering
+Read core application logic, model authoritative data and review a complete application workflow.
+
+Week 07 | Programming fundamentals
+Variables, data types, loops, conditions, functions, errors, modules and pseudocode; Python.
+Practical: Write and test a small waste-weight calculation using synthetic inputs.
+
+Week 08 | Application architecture and UX
+HTML, CSS, JavaScript/TypeScript, frontend/backend, state, accessibility and mobile-first UI.
+Practical: Sketch a role-specific ARANYA dashboard and trace its data flow.
+
+Week 09 | Relational databases and SQL
+Tables, keys, relationships, joins, indexes, normalization, transactions and ACID.
+Practical: Build a small SQLite practice database; query verified waste records.
+
+Week 10 | PostgreSQL and data governance
+Schemas, migrations, constraints, RBAC/RLS, tenancy, backups, recovery and audit logs.
+Practical: Design tenant boundaries; test allowed and denied queries in a disposable database.
+
+Week 11 | Full-stack engineering and integration
+Services, monoliths, microservices, queues, caching, idempotency, retries and event-driven design.
+Practical: Map an end-to-end RupayKg evidence submission and handle duplicate events.
+
+Week 12 | Testing and release engineering
+Unit, integration, end-to-end, security and regression tests; CI evidence, staging and rollback.
+Practical: Review a mock CI failure and write acceptance tests for a reporting workflow.
+
+Progression checkpoint
+Phase gate: explain an application from interface to database, demonstrate a simple working query and
+distinguish passing tests from production readiness.
+
+
+
+
+                                                                                   SYLLABUS v1.0 • 05 DEC 2026 | 3
+
+---
+Page 4 of 6
+
+
+TECHNOLOGY MASTERCLASS / EXECUTIVE CURRICULUM
+PHASE 03 / SIX WEEKS / 36 HOURS
+
+
+Hardware integration and artificial intelligence
+Design an edge-to-cloud workflow and evaluate AI outputs, limitations and agent permissions.
+
+Week 13 | Sensors, electronics and embedded systems
+Measurement, calibration, sampling, ADC, microcontrollers, firmware, power and environmental ratings.
+Practical: Select sensor specifications for a simulated forest monitoring unit.
+
+Week 14 | IoT, edge and field integration
+Gateways, LoRaWAN, cellular, Wi-Fi, MQTT, offline synchronization, device identity and telemetry.
+Practical: Design a store-and-forward flow for ARANYA with synthetic data.
+
+Week 15 | AI and machine learning foundations
+Training versus inference, datasets, features, evaluation, overfitting, neural networks and uncertainty.
+Practical: Compare a rule-based alert with a toy classifier; inspect false positives.
+
+Week 16 | Generative AI and language models
+Tokens, transformers, embeddings, context windows, prompting, inference, hallucinations and cost.
+Practical: Evaluate three responses against the same verified source material.
+
+Week 17 | Knowledge systems and AI integration
+RAG, retrieval, vector search, structured outputs, model routing, MCP and tool calling.
+Practical: Design a read-only knowledge assistant with cited answers and refusal on missing evidence.
+
+Week 18 | Agentic AI and metacognition
+Agents, multi-agent coordination, swarms, permissions, evaluation, human approval and bounded
+correction.
+Practical: Specify a SHAKTI agent workflow with independent review and no uncontrolled authority.
+
+Progression checkpoint
+Phase gate: produce a hardware/software integration diagram, a model evaluation rubric and an agent
+authorization matrix. No physical equipment purchase is required.
+
+
+
+
+                                                                                  SYLLABUS v1.0 • 05 DEC 2026 | 4
+
+---
+Page 5 of 6
+
+
+TECHNOLOGY MASTERCLASS / EXECUTIVE CURRICULUM
+PHASE 04 / SIX WEEKS / 36 HOURS
+
+
+Governance, enterprise architecture and
+commercialisation
+Defend a practical architecture, quantify costs and establish evidence-based release and commercial
+decisions.
+
+Week 19 | Cybersecurity and privacy
+Threat modeling, authentication, authorization, encryption, secrets, supply-chain security and least
+privilege.
+Practical: Threat-model a multi-tenant platform; document mitigations and residual risks.
+
+Week 20 | Engineering assurance and regulation
+Evidence governance, audit trails, source validation, safety, TRL, compliance boundaries and independent
+review.
+Practical: Build a SHAKTI release-gate checklist with verified/pending/blocked evidence states.
+
+Week 21 | Systems and enterprise architecture
+Requirements, system boundaries, architecture decisions, interoperability, APIs, DDD and digital twins.
+Practical: Map stakeholders, data ownership, interfaces and dependencies for one platform.
+
+Week 22 | Digital public infrastructure and ecosystems
+Open standards, digital identity, registries, consent, interoperability, federated systems and institutional
+roles.
+Practical: Compare a public ecosystem with a proposed platform using a source-to-gap crosswalk.
+
+Week 23 | Technology economics and business strategy
+Build versus buy, open-source licenses, IP, total cost of ownership, BOM/BOQ, OEM partnerships and
+pricing.
+Practical: Prepare a costed integrator solution with assumptions, margins and vendor qualification.
+
+Week 24 | Capstone: CTO and founder review
+Synthesize requirements, architecture, data, security, AI, testing, governance and commercial feasibility.
+Practical: Present a design, demonstrate a sandbox vertical slice and defend a go/hold decision.
+
+Progression checkpoint
+Phase gate: defend technical and commercial decisions using evidence; document untested assumptions
+and do not claim compliance or readiness without verification.
+
+
+
+
+                                                                                 SYLLABUS v1.0 • 05 DEC 2026 | 5
+
+---
+Page 6 of 6
+
+
+TECHNOLOGY MASTERCLASS / EXECUTIVE CURRICULUM
+
+
+Assessment and learning method
+Weekly cadence: 2 hours of concepts, 2 hours of guided practice, 1 hour of reading/review and 1 hour of
+assessment. Adjust the pace to demonstrated understanding rather than calendar completion.
+
+Assessment model
+    Component                  Weight      Evidence
+
+    Concept checks             20%         Short quizzes and teach-back explanations
+
+    Practical labs             30%         Code, diagrams, queries or reproducible exercise results
+
+    Phase reviews              20%         Four architecture and judgment reviews
+
+    Capstone                   30%         Design dossier, sandbox demo and defended decision
+Proposed mastery threshold: 75% overall and at least 60% in each component. Critical safety, security or
+evidence-governance gaps must be corrected regardless of score. Retakes are encouraged; completion is
+not external certification.
+
+Capstone deliverables
+     Problem statement, stakeholder map and acceptance criteria.
+     Architecture diagram, interface contracts, data model and one sandbox vertical slice.
+     Threat model, access-control matrix, test results and evidence register.
+     Hardware/software BOM or BOQ where relevant, total cost of ownership and licensing review.
+     CTO decision memo: go, hold or redesign, with limitations and next steps.
+
+Handbook and progress governance
+Maintain one canonical syllabus, a numbered lesson handbook, a glossary, a lab record and an assessment
+register. Mark topics as not started, introduced, practiced or demonstrated. Use version numbers and
+change notes for revisions. Keep learning experiments separate from production repositories and
+databases. No recurring paid services, hardware purchase, live deployment or production modification is
+required.
+
+Next session
+Resume Week 05: Networking and the internet. The earlier lessons introduced networks, IP addresses, DNS
+and ports. Continue with packets, TCP/UDP, HTTP/HTTPS, TLS and a guided request-tracing exercise. Then
+proceed to Week 06: APIs and protocols.
+
+
+
+
+                                                                               SYLLABUS v1.0 • 05 DEC 2026 | 6
