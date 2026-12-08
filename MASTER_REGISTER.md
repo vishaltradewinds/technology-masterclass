@@ -1,6 +1,6 @@
-# VISHAL INFRASYS — Masterclass Register
+# VSEARCH INFRASYS — Masterclass Register
 
-Canonical text for future repository updates. Word/PDF exports are version 1.0 snapshots.
+Canonical text for future repository updates. Working brand updated 8 December 2026; legacy VI-TM identifiers and historical editions remain unchanged. Word/PDF exports are version 1.0 snapshots.
 
 MASTER CURRICULUM  /  KNOWLEDGE REGISTER
 
@@ -9,7 +9,7 @@ Intelligence & Innovation
 
 A first-principles masterclass for a technology founder
 
-VISHAL INFRASYS  |  Integrity · Intelligence · Infrastructure
+VSEARCH INFRASYS  |  Intelligence. Infrastructure. Impact.
 
 Version 1.1  •  5 December 2026  •  Reference ID: VI-TM-MR-001
 
@@ -315,6 +315,6 @@ Next: assess F02; then F03 matter and materials
 
 ### Resume instruction
 
-Resume VISHAL INFRASYS Technology Masterclass from VI-TM-MR-001. Review F02 mathematics practice, explain any errors, then teach F03 matter, atoms and materials. Begin with basics; use simple examples, exercises, limitations and enterprise relevance. Update this register after each documented module.
+Resume VSEARCH INFRASYS Technology Masterclass from VI-TM-MR-001. Review F02 mathematics practice, explain any errors, then teach F03 matter, atoms and materials. Begin with basics; use simple examples, exercises, limitations and enterprise relevance. Update this register after each documented module.
 
 Archive note: source handbooks retain their historical branding and numbering. This register is the controlling sequence. Original teaching widgets are preserved as static exercises, not executable live systems. Historical v1.0 snapshot; subsequent repository import is recorded in Git history.
