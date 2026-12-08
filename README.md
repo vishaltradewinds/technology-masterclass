@@ -1,6 +1,8 @@
-# VISHAL INFRASYS Technology Masterclass
+# VSEARCH INFRASYS Technology Masterclass
 
 Science, Technology, Intelligence & Innovation — first principles to independent technological judgment.
+
+Working brand updated 8 December 2026. Earlier editions and VI-TM identifiers remain historical and stable.
 
 ## Start here
 
